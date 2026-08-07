@@ -21,6 +21,7 @@ Win64_x64/
 # PyInstaller 构建产物
 build/
 dist/
+release/
 *.exe
 *.rar
 *.zip
