@@ -1,0 +1,23 @@
+{
+  "camera_ip": "169.254.x.x",
+  "trigger_mode": "hardware",
+  "exposure_time": 20.0,
+  "plc_enabled": false,
+  "plc_ip": "192.168.1.10",
+  "plc_port": 502,
+  "password": "888888",
+  "max_images": 2000,
+  "min_area": 250,
+  "max_area": 15000,
+  "diff_threshold": 20,
+  "blue_h_min": 75,
+  "blue_h_max": 135,
+  "blue_s_min": 40,
+  "blue_v_min": 40,
+  "roi_y1": 0.1,
+  "roi_y2": 0.38,
+  "roi_x1": 0.38,
+  "roi_x2": 0.98,
+  "normalize_target_mean": 120,
+  "normalize_target_std": 40
+}

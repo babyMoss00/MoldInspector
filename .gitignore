@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# 运行时配置（含本地 IP、密码等）
+inspector_config.json
+
+# 运行时产生的图片与日志
+inspection_images/
+SystemLog/
+DrvLog/
+System/
+
+# OPT / SciCam SDK 二进制（需用户自行安装或从官方获取，不可二次分发）
+Win64_x64/
+*.dll
+*.cti
+
+# PyInstaller 构建产物
+build/
+dist/
+*.exe
+*.rar
+*.zip
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
