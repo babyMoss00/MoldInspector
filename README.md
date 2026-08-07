@@ -94,11 +94,6 @@ build.bat
 | `diff_threshold` | 差分阈值 |
 | `roi_y1` / `roi_y2` / `roi_x1` / `roi_x2` | 检测 ROI（相对坐标 0~1） |
 
-## 注意事项
-
-- `inspector_config.json` 包含本地 IP、密码等敏感信息，已加入 `.gitignore`，请勿上传到公共仓库。
-- `Win64_x64/` 目录下的 SDK 二进制文件、`.dll`、`.cti` 等受官方许可协议约束，同样已加入 `.gitignore`。
-- 运行时产生的 `inspection_images/`、`SystemLog/`、`DrvLog/`、`System/` 等目录也不会被 Git 跟踪。
 
 ## 许可证
 
